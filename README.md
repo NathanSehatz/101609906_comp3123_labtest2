@@ -176,4 +176,4 @@ The application is deployed on Vercel using the GitHub repository and the main b
 - Toronto is the default city.
 - An OpenWeatherMap API key is required for local setup.
 - The local environment file is excluded from Git.
-- The frontend-only implementation exposes the API key to browser requests.
+- The frontend only implementation exposes the API key to browser requests.
